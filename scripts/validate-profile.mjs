@@ -15,13 +15,23 @@ for (const asset of ['profile/metrics.svg']) {
   if (!existsSync(asset)) errors.push(`Missing generated profile asset: ${asset}`);
 }
 
-if (/https:\/\/[^\s)]*\s/.test(readme)) {
-  // Catch malformed Markdown URLs with embedded whitespace.
-  errors.push('README contains a URL with embedded whitespace.');
+// Inspect actual Markdown destinations and HTML URL attributes. Avoid
+// scanning arbitrary README text, which can produce false positives.
+const destinations = [];
+for (const match of readme.matchAll(/\]\(([^)]+)\)/g)) {
+  destinations.push(match[1].trim());
+}
+for (const match of readme.matchAll(/\b(?:href|src)=["']([^"']+)["']/gi)) {
+  destinations.push(match[1].trim());
 }
 
-if (/https?:\/\/[^\s)]*https?:\/\//.test(readme)) {
-  errors.push('README contains a malformed URL with a duplicated protocol.');
+for (const destination of destinations) {
+  if (/^https?:\/\//i.test(destination) && /\s/.test(destination)) {
+    errors.push(`URL contains embedded whitespace: ${destination}`);
+  }
+  if (/https?:\/\/.*https?:\/\//i.test(destination)) {
+    errors.push(`URL contains a duplicated protocol: ${destination}`);
+  }
 }
 
 if (errors.length) {
@@ -30,4 +40,4 @@ if (errors.length) {
   process.exit(1);
 }
 
-console.log('Profile validation passed.');
+console.log(`Profile validation passed (${destinations.length} links checked).`);
