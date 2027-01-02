@@ -63,7 +63,11 @@ Building is a big part of my life, but it isn't the whole story. I enjoy music, 
 - 🎵 [TikTok](https://www.tiktok.com/@iamnotshifuu) — short-form creativity.
 - 🐦 [X](https://x.com/iamnotshifu) — thoughts, builds and conversations.
 
-*Latest creator posts and videos will live here as we wire up reliable public feeds.*
+<!-- YOUTUBE-LATEST:START -->
+<div align="center">
+  <a href="https://www.youtube.com/@iamnotshifu"><strong>Watch the latest on YouTube</strong></a>
+</div>
+<!-- YOUTUBE-LATEST:END -->
 
 ---
 
