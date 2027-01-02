@@ -20,11 +20,13 @@
 
 ## 🚀 About Me
 
-- 🧑🏾‍💻 Full-stack developer and founder building real products, not side projects that die in a repo.
-- 🏢 Founder & CEO of [**NFORSHIFU234 Dev**](https://nforshifu234dev.com) — the studio behind an actual open-source ecosystem, not just a portfolio of one-off packages.
+Building from Lagos, Nigeria. Focused on thoughtful products, practical engineering, and a growing open-source ecosystem in 2027.
+
+- 🧑🏾‍💻 Full-stack developer and founder focused on shipping useful software, building in public, and turning real problems into products.
+- 🏢 Founder of [**NFORSHIFU LOGICFORGE LTD**](https://www.nforshifu234dev.com) — building products and the NFORSHIFU234 developer ecosystem.
 - 🎁 Building [**WishIT**](https://www.wish-it.app) — personalised digital wishes (WishDrops), shipped and iterating on real user feedback.
-- 📦 As of **NFSFU234 Open Source Day (Aug 25, 2026)**, three libraries live under one scope: `@nfsfu234/shotsweep`, `@nfsfu234/tour-guide`, `@nfsfu234/form-validation`.
-- 🧪 Every package here ships through a real CI/CD pipeline — trusted OIDC publishing, automated releases, no manual npm tokens.
+- 📦 Maintainer of three open-source tools under one scope: `@nfsfu234/shotsweep`, `@nfsfu234/tour-guide`, `@nfsfu234/form-validation`.
+- 🧪 I turn recurring problems from building web products into reusable developer tools.
 - 🇳🇬 Lagos-built, built for people on 4G — that shapes every stack decision below.
 - 🧬 The long version of how I got here lives on the [Evolution](https://www.iamnotshifu.com/evolution/portfolio) page.
 - 📚 I write about the wins, the misses, and the "why" on [the blog](https://www.iamnotshifu.com/blog).
@@ -144,7 +146,7 @@ Launched together on **NFSFU234 Open Source Day**:
 - 📷 Instagram: [@iamnotshifu](https://www.instagram.com/iamnotshifu)
 - 📹 YouTube: [@iamnotshifu](https://www.youtube.com/@iamnotshifu)
 - 🖤 TikTok: [@iamnotshifuu](https://www.tiktok.com/@iamnotshifuu)
-- 📘 Facebook: [@iamnotshifuu](https:/www.facebook.com/iamnotshifuu)
+- 📘 Facebook: [@iamnotshifuu](https://www.facebook.com/iamnotshifuu)
 - 📫 Email: [hi@iamnotshifu.com](mailto:hi@iamnotshifu.com)
 
 <details>
